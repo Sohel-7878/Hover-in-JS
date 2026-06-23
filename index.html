@@ -1,0 +1,112 @@
+<!DOCKTYPE HTML>
+<html>
+	<head>
+		<title>
+			Event listener Dropdown in Js
+		</title>
+		<style>
+			body {
+				margin:0;
+				padding:0;
+			}
+			.nav {
+				height:70px;
+				width:100%;
+				background-color:black;
+				display:flex;
+				justify-content:center;
+				align-items:center;
+			}
+			.nav2 {
+				height:70px;
+				width:60%;
+				background-color:black;
+				gap:100px;
+				display:flex;
+			}
+			.child {
+				font-size:22px;
+				font-weight:bold;
+				color:white;
+				display:flex;
+				<!-- justify-content:center; -->
+				align-items:center;
+			}
+			.abc {
+				font-size:22px;
+				font-weight:bold;
+				color:white;
+				display:flex;
+				<!-- justify-content:center; -->
+				align-items:center;
+			}
+			.hov {
+				display:none;
+				font-weight:bold;
+				padding-top:0.1%;
+				font-size:17px;
+				background-color:whitesmoke;
+			}
+			.div {
+				background-image:url('');
+				height:571px;
+				width:100%;
+			}
+		</style>
+		<!-- <script src="https://cdn.tailwindcss.com"></script> -->
+		<!-- https://hips.hearstapps.com/hmg-prod/images/mt-assiniboine-provincial-park-at-sunrise-royalty-free-image-1623253564.jpg -->
+	</head>
+<body>
+	<!-- <button id="dbl"> -->
+		<!-- Double Click -->
+	<!-- </button> -->
+	<div class="nav">
+		<div class="nav2">
+				<p class="child">
+					America	
+				</p>
+				<p class="child">
+					China	
+				</p>
+				<p class="child">
+					Japan
+				</p>
+				<p class="child">
+					Brazil	
+				</p>
+				
+			<div>
+					<p class="child" id="ab">
+						India
+					</p>	
+				<div class="hov" id="h">
+					<p>Mumbai</p>
+					<p>Banglore</p>
+					<p>Kolkata</p>
+				</div>
+			</div>
+		</div>
+	</div>	
+	<div class="div">
+		
+	</div>	
+</body>
+	<script>
+		let h = document.getElementById('h');
+			
+			function show() {
+				document.getElementById('h').style.display = 'block';
+				console.log("ok")
+			}
+			function hide() {
+				document.getElementById('h').style.display = 'none';
+				console.log("ok")
+			}
+		
+		ab.addEventListener("mouseover" ,show);
+		ab.addEventListener("mouseout" ,hide);
+		
+		
+	</script>
+</html>
+	.innerHTML
